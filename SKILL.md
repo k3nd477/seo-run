@@ -11,7 +11,7 @@ Run the full SEO audit pipeline for this project. Follow these steps exactly:
 Use the Agent tool to launch all three of the following agents **in a single message** (parallel, background). Do not wait for one before launching the others.
 
 1. **URL Distribution agent** — invoke the `/url-distribution` skill and return its full output
-2. **GSC Fetch agent** — invoke `/seo-strategy fetch-gsc` and return its full output
+2. **GSC Fetch agent** — invoke `/fetch-gsc` and return its full output
 3. **Podcast SEO scan agent** — invoke `/podcast-seo scan-content` and return its full output
 
 Launch all three with `run_in_background: true`.
